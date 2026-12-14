@@ -1,0 +1,59 @@
+This is one of the most common beginner questions.
+
+Java and JavaScript are two different programming languages.
+
+Their names are similar, but they have different histories, designs, and common use cases.
+Comparison
+Feature	                        Java	                                JavaScript
+
+Type system	                    Statically typed	                    Dynamically typed
+Common usage	                Backend, enterprise, Android	        Frontend, backend, web
+Execution	                    JVM	                                    JavaScript runtime
+OOP model	                    Class-based	                            Prototype-based, with class syntax
+Compilation	                    Compiled to bytecode	                Commonly executed by a JS engine with JIT optimizations
+Variable declaration	        Explicit types generally required	    let, const, var
+Backend frameworks	            Spring Boot	                            Node.js ecosystem, Express
+File extension	                .java	                                .js
+
+Example: Declaring variables
+Java:
+    int age = 20;
+    String name = "Sai";
+        System.out.println(name);
+        System.out.println(age);
+
+JavaScript:
+    let age = 20;
+    let name = "Sai";
+        console.log(name);
+        console.log(age);
+
+Notice something?
+
+    In Java, we specify the data type:
+    int age = 20;
+
+    In JavaScript, we generally use let or const without explicitly declaring the variable's type:
+    let age = 20;
+
+
+JavaScript is dynamically typed, meaning a variable can hold values of different types during execution.
+For example:
+    let value = 10;
+    value = "Hello";
+
+This is valid JavaScript.
+
+But the equivalent reassignment is not valid in Java:
+    int value = 10;
+    value = "Hello"; // Compilation error
+
+
+Because value was declared as an integer.
+Can JavaScript be used for backend development?
+Absolutely!
+
+For example:
+- Java backend          → Spring Boot.
+- JavaScript backend    → Node.js with Express or other frameworks.
+Both can build APIs, connect to databases, authenticate users, and power web applications.

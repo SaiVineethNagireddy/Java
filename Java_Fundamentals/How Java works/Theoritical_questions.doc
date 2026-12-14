@@ -1,0 +1,72 @@
+Question 1
+
+Imagine this situation:
+
+    A company has two employees.
+    - Employee A develops Java applications.
+    - Employee B only needs to run the Java application developed by Employee A.
+    Question: Does Employee B need the complete JDK just like Employee A? Or does Employee B only need the runtime components?
+
+    Explain why, and tell me the difference between what Employee A needs and what Employee B needs.
+
+Answer
+    Employee A needs development tools, while Employee B generally needs only runtime components.
+
+        Employee A needs to:
+                - Write Java source code (.java).
+                - Compile source code into bytecode (.class).
+                - Run and test applications.
+                - Debug applications.
+                Therefore, Employee A needs the JDK, which includes development tools such as javac, along with runtime components.
+
+        Employee B needs to:
+                - Receive the compiled application.
+                - Run the application.
+                - Use its functionality.
+                Employee B generally needs a compatible Java runtime, not the complete development kit.
+
+
+                
+Question 2
+
+    Does the JVM convert Student.class back into Student.java before executing it? Or does it execute the bytecode directly? Explain why?
+
+Answer
+    The JVM does not convert bytecode back into Java source code.
+    It works with the bytecode directly.
+
+    A more accurate explanation is:
+        - The interpreter executes bytecode instructions.
+        - The JVM monitors execution and gathers runtime information.
+        - The JIT compiler identifies suitable frequently executed code and compiles it into optimized native machine code.
+        - The JVM can then execute that native code instead.
+
+
+Question 3
+
+    Now imagine you delete FirstCode.java but keep FirstCode.class.
+    Can you still execute your program using: "java FirstCode"
+
+Answer
+    Even after deleting FirstCode.java, you can still execute the program as long as FirstCode.class and its required dependencies are available.
+
+        Note:
+            - .java is needed when you want to compile or modify the original source code.
+            - .class is sufficient for executing that compiled class, assuming its dependencies are available.
+            - You cannot automatically recover the exact original .java file from .class. Decompilers can sometimes reconstruct readable source-like code, but comments and original formatting are generally lost.
+
+
+Question 4
+
+    Why do you think the .class file contains information about methods and strings even though it is no longer Java source code?
+
+Answer
+    That during compilation, Java extracts the information from the source code and converts it into an intermediate language (bytecode), while preserving the information needed for execution.
+
+
+Question 5
+
+    If the JVM executes bytecode instead of Java source code, why doesn't the JVM need to understand Java syntax such as int, public, class, or System.out.println()?
+
+Answer
+    Java source code and bytecode are different representations of the same program.

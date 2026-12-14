@@ -1,0 +1,57 @@
+Java vs C and C++
+    To understand why Java was created, it's useful to compare it with C and C++.
+
+First, let's understand the three languages:
+    C       – A procedural, general-purpose programming language.
+    C++     – A multi-paradigm language supporting procedural and object-oriented programming, among other styles.
+    Java    – A class-based, object-oriented language with automatic memory management.
+
+Comparison table
+Feature             	        C	                    C++	                                           Java
+Programming style	            Procedural	            Multi-paradigm	                                Class-based OOP
+Platform portability	        Recompile for target	Recompile for target	                        JVM bytecode portability
+Memory management	            Manual	                Manual or smart pointers	                    Garbage collection
+Pointers	                    Yes	                    Yes	                                            No direct pointer manipulation
+Multiple inheritance of classes	Not applicable	        Yes	                                            No
+Operator overloading	        No	                    Yes	                                            Generally no
+Compilation	                    Native machine code	    Native machine code	                            Bytecode, then JVM execution
+Common use	                    Systems programming	    Games, systems, high-performance software	    Enterprise and backend applications
+
+Example 1: Memory management
+In C, you may allocate and release memory manually.
+    int *ptr = malloc(sizeof(int));
+    *ptr = 10;
+    free(ptr);
+
+In Java:
+    int[] numbers = new int[5];
+
+
+Java automatically manages the memory used by the array and can reclaim it when it becomes unreachable and eligible for garbage collection.
+
+You don't need to call free().
+Example 2: Platform independence
+Consider this situation:
+
+You write a C program on Windows and compile it into a Windows executable.
+
+That executable is not automatically compatible with Linux.
+
+In Java:
+1. Write your code.
+2. Compile it into bytecode.
+3. Run it using a compatible JVM.
+That's the idea behind:
+
+Write Once, Run Anywhere.
+
+Which is better?
+There is no universal winner.
+Requirement	Common choice
+Operating systems and embedded programming	C
+Game engines and performance-intensive applications	C++
+Enterprise backend development	Java
+Large-scale business applications	Java
+Low-level hardware interaction	C / C++
+
+Java is a very good choice for your backend development goal, but understanding C and C++ will also help you appreciate how programming languages manage memory and interact with hardware.

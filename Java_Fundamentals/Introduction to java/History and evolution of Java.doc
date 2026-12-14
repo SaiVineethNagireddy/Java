@@ -1,0 +1,48 @@
+History and evolution of Java
+
+    Java was developed by James Gosling and his team at Sun Microsystems.
+
+Java history timeline
+
+1. 1991 – Green Project
+   Sun Microsystems started the Green Project to develop software for electronic consumer devices.
+
+2. 1995 – Java officially introduced  
+   The language was publicly introduced. Its original name was Oak, later renamed Java.
+
+3. 1996 – JDK 1.0
+   The first official JDK release made Java available to developers.
+
+4. 2004 – Java 5
+   Major additions included generics, annotations, enhanced for loops, and autoboxing.
+
+5. 2014 – Java 8
+   A major release introducing lambda expressions, Stream API, and functional programming features.
+
+6. 2017 – Java 9
+   Introduced the Java Platform Module System.
+
+7. 2018 onwards – Six-month release cycle
+   Java moved to a predictable release schedule.
+
+8. 2021 – Java 17
+   An important Long-Term Support (LTS) release.
+
+9. 2023 – Java 21
+   Another major LTS release, including virtual threads.
+
+10. 2025 – Java 25
+    A newer LTS release with further language and platform improvements.
+
+Who owns Java today?
+
+Sun Microsystems was acquired by Oracle in 2010. Oracle now plays a major role in Java development, alongside the wider Java community.
+
+Why is Java still relevant?
+
+Because it has:
+- A mature ecosystem.
+- Strong backward compatibility.
+- Extensive libraries and frameworks.
+- Large enterprise adoption.
+- Continuous improvements and new releases.
