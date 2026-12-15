@@ -1,0 +1,32 @@
+4. Compiling and Executing Java Programs
+
+    A Java source file normally has the .java extension.
+
+Example source file: "FirstCode.java"
+
+            public class FirstCode {
+                public static void main(String[] args) {
+                    System.out.println("Learning Java");
+                }
+            }
+
+Traditional compile-and-run process
+
+Step 1 — Compile the source file
+        javac FirstCode.java
+        The compiler creates:
+        FirstCode.class
+        The .class file contains Java bytecode and class-file information.
+
+Step 2 — Run the compiled class
+        java FirstCode
+        Output:
+            Learning Java
+
+When launching a class this way, use the class name without .class.
+
+Running a source file directly
+    Modern Java also supports source-file mode: "java FirstCode.java"
+        This lets Java compile and run a source file with one command. It is convenient for small programs and experiments.
+
+The traditional javac then java workflow is still important to understand and use.

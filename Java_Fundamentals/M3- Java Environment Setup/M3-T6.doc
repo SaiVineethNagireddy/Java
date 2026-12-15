@@ -1,0 +1,81 @@
+6. Reading Java Compiler Errors
+
+    A compiler error is a message produced when the Java compiler cannot compile the source code as written.
+
+A useful way to inspect an error is to look for:
+1. The source filename.
+2. The reported line number.
+3. The error description.
+4. The position marker, often shown as ^.
+5. The reported line and nearby lines—especially the lines before it.
+
+    The reported line is where the compiler detected a problem. The actual cause can sometimes be on an earlier line.
+
+**Error 1 — Missing semicolon
+    Example:
+        System.out.println("Learning Java")
+        A typical compiler message may include:
+        error: ';' expected
+        Correction:
+        System.out.println("Learning Java");
+
+**Error 2 — Cannot find symbol
+    Example:
+        public class ErrorDemo {
+            public static void main(String[] args) {
+                System.out.println(message);
+            }
+        }
+If message has not been declared, the compiler may report:
+error: cannot find symbol
+Meaning: Java cannot resolve the name being used.
+
+Common causes:
+- A variable has not been declared.
+- A variable or method name is misspelled.
+- A class or required import cannot be found.
+Correction:
+    public class ErrorDemo {
+        public static void main(String[] args) {
+            String message = "Learning Java";
+            System.out.println(message);
+        }
+    }
+
+**Error 3 — Misspelled variable name
+    int number = 10;
+    System.out.println(numbre);
+        number and numbre are different identifiers. Correct the spelling:
+            int number = 10;
+            System.out.println(number);
+
+**Error 4 — Incompatible types
+    Incorrect:
+        int age = "25";
+        The variable is an int, but "25" is a String because it is enclosed in quotation marks.
+
+    Correction using an integer:
+        int age = 25;
+        Or use a String variable:
+        String age = "25";
+
+**Error 5 — Public class name and filename do not match
+    If the file is named Student.java, this declaration is incorrect:
+        public class Teacher {
+        }
+        A public top-level class must have the same name as its source filename, including capitalization.
+
+    Correct:
+        // File: Student.java
+        public class Student {
+        }
+
+
+Four compiler errors reviewed
+
+Compiler message / problem	          |   Meaning
+
+';' expected	                      |   A semicolon is missing or the parser expected one.
+cannot find symbol	                  |   Java cannot resolve a name.
+incompatible types	                  |   A value cannot be assigned or used as the required type.
+Public class filename mismatch	      |   The public class name does not match the filename.

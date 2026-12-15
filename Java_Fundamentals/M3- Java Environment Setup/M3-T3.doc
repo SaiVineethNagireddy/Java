@@ -1,0 +1,51 @@
+3. Command Prompt (CMD) and PowerShell
+
+    Both CMD and PowerShell are Windows command-line environments. Both can run Java commands when Java is configured correctly.
+
+Useful commands
+Task	                |   Command Prompt      |   PowerShell
+Display JAVA_HOME	    |   echo %JAVA_HOME%	|   echo $env:JAVA_HOME
+Show current directory	|   cd	                |   Get-Location
+List files and folders	|   dir	                |   Get-ChildItem
+Move into a folder	    |   cd Day2	            |   cd Day2
+Move to parent folder	|   cd ..	            |   cd ..
+Create a folder	        |   mkdir Day2	        |   mkdir Day2
+Clear the terminal	    |   cls	                |   Clear-Host
+
+
+PowerShell commands and aliases
+
+Full command	|   Common alias	    |   Purpose
+Get-Location	|   pwd	                |   Shows the current directory.
+Get-ChildItem	|   ls or dir	        |   Lists directory contents.
+Clear-Host	    |   cls or clear	    |   Clears the visible terminal screen.
+
+Note: Get-ChildItem can show names, last-modified dates, sizes and attributes. The displayed LastWriteTime is the last-modified time, not necessarily the creation time.
+
+
+Navigating folders
+Suppose the current folder is:
+    C:\Users\Student\JavaPractice
+Create a folder:
+    mkdir Day2
+Enter the folder:
+    cd Day2
+Check the current location:
+    Get-Location
+List its contents:
+    Get-ChildItem
+Return to the parent folder:
+    cd ..
+Clear the terminal:
+    Clear-Host
+Checking the PowerShell version
+    $PSVersionTable.PSVersion
+This displays the version of PowerShell. It is separate from the Java version.
+
+
+Running Java commands
+    These commands work in both CMD and PowerShell:
+        -java -version
+        -javac -version
+        -javac FirstCode.java
+        -java FirstCode

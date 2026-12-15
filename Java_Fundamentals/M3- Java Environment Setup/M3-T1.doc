@@ -1,0 +1,15 @@
+1. Installing the JDK
+
+What is the JDK?
+JDK stands for Java Development Kit. It is the software package used to develop Java applications.
+
+It includes tools such as:
+- javac — the Java compiler.
+- java — the Java application launcher.
+- javap — the class-file disassembler.
+- Java runtime components and libraries.
+Our setup
+- Operating system: Windows
+- Installed JDK: Java 25 LTS
+- Editor: Visual Studio Code
+- Terminal used: PowerShell and Command Prompt

@@ -1,0 +1,107 @@
+7. Basic Debugging in VS Code
+
+
+*What is debugging?
+    Debugging is the process of examining a program while it runs to understand its behaviour and locate problems.
+    A program can compile successfully and still produce an incorrect result. That may be a logical error.
+
+
+Three broad error categories:
+- Syntax/compile-time error: The source code does not satisfy Java's language rules, so compilation fails.
+- Runtime error: A problem occurs while the program is executing.
+- Logical error: The program runs, but its result or behaviour is not what was intended.
+
+Example of a logical error
+    public class DebugDemo {
+        public static void main(String[] args) {
+            int a = 10;
+            int b = 20;
+
+            int sum = a - b;
+
+            System.out.println(sum);
+        }
+    }
+
+Actual output:
+            -10
+
+If the intention was to add the numbers, the expected output was: 30
+    The expression a - b is valid Java, so the compiler does not know that addition was intended. Debugging can help inspect the values and follow the execution.
+
+
+*What is a breakpoint?
+    A breakpoint tells the debugger to pause execution when it reaches a selected line.
+    In VS Code, click in the gutter to the left of the line number. A red dot indicates a breakpoint.
+
+Starting the debugger
+    1. Open the Java file in VS Code.
+    2. Set a breakpoint beside the line you want to inspect.
+    3. Open Run and Debug.
+    4. Start debugging with F5.
+    5. When execution reaches the breakpoint, inspect the highlighted line and the variables in the Local panel.
+
+*Debugging controls
+
+Shortcut	    |   Feature	            |   Purpose
+
+F5	            |   Start / Continue	|   Starts debugging or resumes execution until another pause or completion.
+F10	            |   Step Over	        |   Executes the current line without stepping into a called method.
+F11	            |   Step Into	        |   Enters a method call so you can inspect its code.
+Shift + F11	    |   Step Out	        |   Finishes the current method and returns to its caller.
+
+    The debugger's exact pause location can depend on the statement, breakpoint placement and Java debugger behaviour.
+
+**Step Over — F10
+    Suppose execution is paused at:
+    int sum = a - b;
+    Pressing F10 executes that statement and advances to the next executable statement. In our exercise, the Local panel then showed:
+    a = 10
+    b = 20
+    sum = -10
+    Pressing F10 again executed the System.out.println(sum); statement.
+
+**Step Into — F11
+    Example:
+        public class DebugDemo {
+            static int calculateSum(int a, int b) {
+                return a + b;
+            }
+
+            public static void main(String[] args) {
+                int result = calculateSum(10, 20);
+                System.out.println(result);
+            }
+        }
+    When paused at:
+        int result = calculateSum(10, 20);
+        Press F11 to enter calculateSum() and inspect its statements and parameters.
+        Inside the method, the Local panel can show:
+        a = 10
+        b = 20
+        The method calculates 30 and returns it to the calling code.
+
+Important: F11 does not always enter another method. If the current statement has no method call to enter, it advances execution. For example, stepping on a return statement can return execution to the caller.
+
+**Step Out — Shift + F11
+    When paused inside a method, Shift + F11 runs until the current method finishes and returns to its caller.
+    For example, when paused inside calculateSum(), Step Out returns to main().
+    If you are already in the outer method, there may be no deeper method to step out of.
+
+
+**Inspecting variables
+    While the debugger is paused:
+        - Look at the Local panel to inspect variables available in the current method.
+        - Hover the mouse over a variable in the editor to see its current value in a popup.
+    In our exercise, hovering over result displayed:
+    30
+
+
+What we practised
+- Set a breakpoint.
+- Started debugging with F5.
+- Inspected local variables.
+- Used F10 to execute one statement at a time.
+- Used F11 to enter a method.
+- Used Shift + F11 to return from a method to its caller.
+- Hovered over a variable to inspect its value.

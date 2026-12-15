@@ -1,0 +1,55 @@
+2. Configuring JAVA_HOME and PATH
+
+    These are two different environment variables with different purposes.
+
+JAVA_HOME
+    JAVA_HOME points to the root directory of the JDK installation.
+
+Example (your actual folder may differ):
+    C:\Program Files\Java\jdk-25
+        It normally points to the JDK folder itself—not its bin folder.
+
+Some development tools and scripts, including common Maven startup scripts, check JAVA_HOME to locate Java.
+
+PATH
+    PATH is a list of directories Windows searches when you enter a command.
+
+The JDK's bin folder contains executable tools such as:
+- java.exe
+- javac.exe
+- javap.exe
+That is why the JDK bin directory should be included in PATH.
+
+Example:
+C:\Program Files\Java\jdk-25\bin
+You can also use this entry if JAVA_HOME is configured:
+%JAVA_HOME%\bin
+
+
+Difference between JAVA_HOME and PATH
+JAVA_HOME	                                 |  PATH
+Identifies the JDK installation directory.	 |  Helps Windows find executable commands.
+Usually points to the JDK root folder.	     |  Includes the JDK's bin folder.
+Used by tools and scripts that read it.	     |  Used when resolving commands such as java and javac.
+
+Important: Changing JAVA_HOME does not automatically change the JDK directory entries already present in PATH. If the two point to different JDK versions, commands found through PATH and tools that consult JAVA_HOME may use different installations.
+
+Commands to verify the setup
+
+In PowerShell:
+-echo $env:JAVA_HOME
+-where.exe java
+-where.exe javac
+-java -version
+-javac -version
+
+In Command Prompt:
+-echo %JAVA_HOME%
+-where java
+-where javac
+-java -version
+-javac -version
+    - echo displays the environment-variable value.
+    - where shows the executable path Windows finds.
+    - java -version checks the Java launcher version.
+    - javac -version checks the compiler version.

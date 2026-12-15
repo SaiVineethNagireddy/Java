@@ -1,0 +1,249 @@
+Section A — PowerShell and folder navigation
+
+Question 1
+    Which PowerShell command displays the current working directory?
+Your answer:
+    Correct answer: Get-Location
+Explanation: 
+    It displays the path of the directory currently open in the terminal. pwd is a common alias.
+
+
+Question 2
+    Which PowerShell command lists the files and folders in the current directory?
+Your answer:
+    Correct answer: Get-ChildItem
+Explanation: 
+    It lists directory contents and may show details such as last-modified time, size and attributes. ls and dir are common aliases.
+
+
+Question 3
+    Which command enters an existing folder named Day1?
+Your answer:
+    Correct answer: cd Day1
+Explanation: 
+    cd changes the current directory. The folder must already exist.
+
+
+Question 4
+    Which command moves from the current folder to its parent folder?
+Your answer:
+    Correct answer: cd ..
+Explanation: 
+    .. represents the parent directory.
+
+
+Question 5
+    Which PowerShell command clears the visible terminal screen?
+Your answer:
+    Correct answer: Clear-Host
+Explanation: 
+    cls is a shorter alias. Clearing the screen does not delete files or folders.
+
+
+Question 6
+    Which command creates a folder named Day2 in PowerShell?
+Your answer:
+    Correct answer: mkdir Day2
+Explanation: 
+    mkdir creates a directory. It does not enter that directory.
+
+
+Question 7
+    After creating Day2, which command enters it?
+Your answer:
+    Correct answer: cd Day2
+Explanation:
+    mkdir Day2 creates the folder; cd Day2 changes into it.
+
+
+Question 8
+    Which command can you use to check that you are inside Day2?
+Your answer:
+    Correct answer: Get-Location
+Explanation: 
+    It prints the current directory path.
+
+
+Question 9
+    Which command lists the contents of Day2?
+Your answer:
+    Correct answer: Get-ChildItem
+Explanation: 
+    It displays the files and folders inside the current directory.
+
+
+
+Section B — CMD and PowerShell
+
+Question 10
+    Can you run java -version in both Command Prompt and PowerShell?
+Your answer:
+    Correct answer: Yes, in both.
+Explanation: 
+    Both terminals can run Java commands when Java is installed and the executable can be found through PATH.
+
+
+Question 11
+    In Command Prompt, which command displays the JAVA_HOME environment variable?
+Your answer:
+    Correct answer: echo %JAVA_HOME%
+Explanation: 
+    CMD uses %VARIABLE_NAME% syntax.
+
+
+Question 12
+    In PowerShell, which command displays JAVA_HOME?
+Your answer:
+    Correct answer: echo $env:JAVA_HOME
+Explanation: 
+    PowerShell accesses environment variables through $env:.
+
+
+Question 13
+    What does $PSVersionTable.PSVersion display?
+Your answer:
+    Correct answer: The installed PowerShell version.
+Explanation: 
+    It reports the PowerShell version, not the Java version.
+Section C — Compiler errors
+
+
+Question 14
+    If the compiler reports ';' expected, what should you investigate?
+Your answer:
+    Correct answer: A missing semicolon or a nearby syntax issue.
+Explanation: 
+    Check the reported line and surrounding lines. Sometimes an earlier syntax problem causes a later error message.
+
+
+Question 15
+    What does cannot find symbol commonly mean?
+Your answer:
+    Correct answer: Java cannot resolve a name, such as an undeclared or misspelled variable or method.
+Explanation: 
+    Check spelling, declaration and whether the required class or import is available.
+
+
+Question 16
+    In this code, what is the problem?
+    int number = 10;
+    System.out.println(numbre);
+Your answer:
+    Correct answer: The variable name is misspelled in the print statement.
+Explanation: 
+    number and numbre are different identifiers.
+
+
+Question 17
+    Why is this assignment invalid?
+    int age = "25";
+Your answer:
+    Correct answer: A String value is being assigned to an int variable.
+Explanation: 
+    25 is an integer literal; "25" is a String literal. Use int age = 25; or declare age as a String.
+
+
+Question 18
+    The file is named Student.java, but it contains public class Teacher. What is wrong?
+Your answer:
+    Correct answer: The public class name does not match the filename.
+Explanation: 
+    A public top-level class must have the same name as its source file, including capitalization.
+
+
+Question 19
+    When a compiler reports an error on a particular line, should you inspect only that line?
+Your answer:
+    Correct answer: No. Check the reported line and the surrounding lines, especially earlier lines.
+Explanation: 
+    An unclosed quotation mark, missing brace or other earlier problem can cause an error to be detected later.
+
+
+
+Section D — Debugging
+Question 20
+    A Java program compiles successfully but produces an unexpected result. What kind of error might it contain?
+Your answer:
+    Correct answer: A logical error.
+Explanation:
+    The code is valid enough to compile and run, but its logic does not produce the intended result.
+
+
+Question 21
+    What is a breakpoint?
+Your answer:
+    Correct answer: A selected point in the code where the debugger pauses program execution.
+Explanation: 
+    It lets you inspect the current line and variable values.
+
+
+Question 22
+    Which shortcut starts or continues debugging in VS Code?
+Your answer:
+    Correct answer: F5
+Explanation: 
+    F5 starts a debugging session or resumes execution after a pause.
+
+
+Question 23
+    Which shortcut executes the current line without stepping into a called method?
+Your answer:
+    Correct answer: F10 — Step Over.
+Explanation: 
+    It executes the current statement and moves to the next executable statement.
+
+
+Question 24
+    Which shortcut enters a method call?
+Your answer:
+    Correct answer: F11 — Step Into.
+Explanation: 
+    It lets you inspect the code inside the called method, when there is a method call to enter.
+
+
+Question 25
+    Which shortcut finishes the current method and returns to its caller?
+Your answer:
+    Correct answer: Shift + F11 — Step Out.
+Explanation: 
+    It runs the remainder of the current method and returns to the calling method.
+
+
+Question 26
+    What does the Local panel show while debugging?
+Your answer:
+    Correct answer: Local variables and their current values in the current execution context.
+Explanation: 
+    It helps you inspect the program's state while execution is paused.
+
+
+Question 27
+    What happens when you hover over a variable while the debugger is paused?
+Your answer:
+    Correct answer: VS Code can show a popup with the variable's current value.
+Explanation: 
+    This is variable inspection.
+
+
+Question 28
+    You are paused at int result = calculateSum(10, 20); and want to enter calculateSum(). Which shortcut do you use?
+Your answer:
+    Correct answer: F11
+Explanation: 
+    Step Into enters the method so you can inspect its statements and parameters.
+
+
+Question 29
+    You are inside calculateSum() and want to return to the calling method. Which shortcut do you use?
+Your answer:
+    Correct answer: Shift + F11
+Explanation: 
+    Step Out finishes the current method and returns to its caller.
+
+
+Question 30
+    Does pressing F11 always enter another method?
+Your answer:
+    Correct answer: No.
+Explanation: 
+    F11 enters a method when the current statement contains a method call. If there is no method call to enter, execution advances; a return statement can take execution back to the caller.

@@ -1,0 +1,12 @@
+5. Using VS Code for Java
+
+We used Visual Studio Code as the Java editor and development environment.
+
+The practical workflow was:
+1. Open the Java project folder in VS Code.
+2. Create a file with a .java extension.
+3. Write and save the Java source code.
+4. Use the integrated terminal to compile and run it, or use the Java run/debug features.
+5. Read compiler messages if compilation fails.
+6. Use Run and Debug to investigate a program while it executes.
+VS Code was used for this module. IntelliJ IDEA is another Java IDE, but installing it was not required to complete this setup module.
