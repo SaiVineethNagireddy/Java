@@ -1,0 +1,12 @@
+4. Statements and Expressions
+    An expression produces a value. A statement is a complete instruction that Java can execute.
+
+Example:
+int age = 25;
+- 25 is an expression because it produces a value.
+- int age = 25; is a complete statement that declares and initializes a variable.
+
+Another example:
+int result = 10 + 20;
+- 10 + 20 is an expression that produces 30.
+- The complete declaration and assignment is a statement.

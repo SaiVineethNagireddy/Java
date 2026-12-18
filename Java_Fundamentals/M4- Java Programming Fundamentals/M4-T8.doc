@@ -1,0 +1,12 @@
+8. Case Sensitivity
+    Java is case-sensitive. Uppercase and lowercase letters are treated as different characters.
+
+Example:
+    int age = 25;
+    System.out.println(Age); // Error: Age is not the same identifier as age
+The variable was declared as age, but the code tries to use Age. Since Age has not been declared, the compiler reports a cannot find symbol error.
+
+Correct version:
+    int age = 25;
+    System.out.println(age);
+Keywords are also case-sensitive. For example, class is a keyword, while Class and CLASS are not that keyword.

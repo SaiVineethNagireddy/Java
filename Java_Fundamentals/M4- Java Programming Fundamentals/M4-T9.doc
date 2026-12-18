@@ -1,0 +1,53 @@
+9. Keywords and Identifiers
+
+Keywords
+    Keywords are reserved words with predefined meanings in Java. Examples include:
+        - public
+        - class
+        - static
+        - void
+        - int
+        - if
+        - else
+        - return
+A keyword cannot be used as an identifier.
+
+
+Identifiers
+    Identifiers are names created by the programmer for classes, variables, methods, and other program elements.
+
+Examples:
+- StudentDetails — class name
+- studentAge — variable name
+- calculateSalary — method name
+
+Basic identifier rules
+1. An identifier cannot begin with a digit.
+2. It can begin with a letter, underscore (_), or dollar sign ($).
+3. It cannot contain spaces.
+4. It cannot be a Java keyword.
+5. Identifiers are case-sensitive.
+
+Examples:
+
+Identifier	    |   Valid?	    |   Reason
+studentAge	    |   Yes	        |   Begins with a letter
+2student	    |   No	        |   Begins with a digit
+_marks	        |   Yes	        |   Begins with an underscore
+class	        |   No	        |   class is a keyword
+$salary	        |   Yes	        |   Dollar sign is permitted
+
+Although $ is allowed, it is not commonly recommended for ordinary 
+variable names.
+
+Naming conventions
+    Naming conventions improve readability. They are recommendations, not syntax rules enforced by the compiler.
+
+Program element	    |   Common convention	    |   Example
+Class	            |   PascalCase	            |   StudentDetails
+Variable	        |   camelCase	            |   studentAge
+Method	            |   camelCase	            |   calculateSalary()
+Constant	        |   UPPER_SNAKE_CASE	    |   MAXIMUM_MARKS
+
+A constant is commonly declared with final:
+    final int MAXIMUM_MARKS = 100;

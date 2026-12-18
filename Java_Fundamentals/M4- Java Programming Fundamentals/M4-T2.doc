@@ -1,0 +1,11 @@
+2. Classes and the main() Method
+
+A class is a basic building block of a Java program. The main() method is the conventional starting point for a standalone Java application.
+
+        public class Demo {
+            public static void main(String[] args) {
+                System.out.println("Program starts here");
+            }
+        }
+
+For now, remember that the Java launcher looks for the appropriate main() method to start a traditional application.

@@ -1,0 +1,10 @@
+5. Code Blocks and Curly Braces { }
+    Curly braces group statements into a block.
+            public class Demo {                 // Class block begins
+                public static void main(String[] args) {  // Method block begins
+                    System.out.println("Hello");
+                }                               // Method block ends
+            }                                   // Class block ends
+
+Each opening brace { must have a matching closing brace }.
+If a closing brace is missing, the compiler may report an error such as reached end of file while parsing. The program will not compile until the syntax is corrected.

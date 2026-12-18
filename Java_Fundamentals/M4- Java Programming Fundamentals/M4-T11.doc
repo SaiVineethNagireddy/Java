@@ -1,0 +1,67 @@
+11. Printing Output: print(), println(), and printf()
+All three are commonly used through System.out.
+A. System.out.print()
+Prints text without automatically moving to the next line.
+System.out.print("Java ");
+System.out.print("Programming");
+Output:
+Java Programming
+B. System.out.println()
+Prints text and then moves to the next line.
+System.out.println("Java");
+System.out.println("Programming");
+Output:
+Java
+Programming
+C. System.out.printf()
+Prints formatted output. It does not automatically move to the next line unless a newline is included in the format string.
+String name = "Java";
+int version = 25;
+
+System.out.printf("Learning %s version %d", name, version);
+Output:
+Learning Java version 25
+Common format specifiers
+Format specifier	Purpose	Example
+%s	String	"""Rahul"""
+%d	Integer	22
+%f	Floating-point value	85.5
+%.2f	Floating-point value displayed with two digits after the decimal point	85.50
+%c	Character	'A'
+%b	Boolean	true
+The format specifiers match the values supplied after the format string, in order.
+
+Example:
+int a = 10;
+int b = 20;
+
+System.out.printf("A = %d and B = %d", a, b);
+Output:
+A = 10 and B = 20
+There are two %d placeholders, so the first receives a and the second receives b.
+Formatting decimal values with %.2f
+double percentage = 86.6778;
+System.out.printf("Percentage: %.2f", percentage);
+Output:
+Percentage: 86.68
+- .2 means display two digits after the decimal point.
+- f is the floating-point conversion.
+- The displayed value is rounded to two decimal places.
+- Formatting the output does not change the original variable. percentage still holds 86.6778.
+Moving to a new line with %n
+%n inserts a platform-appropriate line separator in printf().
+System.out.printf("Java");
+System.out.printf("Programming%n");
+System.out.printf("Language");
+Output:
+JavaProgramming
+Language
+The first two words appear on the same line because the first printf() does not add a newline. %n moves the output to the next line before Language is printed.
+
+The escape sequence \n also represents a newline. In printf(), %n is generally preferred when you want a platform-appropriate line separator.
+Important: printf() does not add a newline automatically
+System.out.printf("Hello");
+System.out.printf("Java");
+Output:
+HelloJava
+If a line break is needed, include %n or \n in the format string.

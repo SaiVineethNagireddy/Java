@@ -1,0 +1,24 @@
+7. Comments in Java
+    Comments explain code to people reading it. Java ignores comments during normal compilation and execution.
+
+A. Single-line comment
+    Starts with //.
+        // This is a single-line comment
+        int age = 25;
+
+B. Multiline comment
+    Starts with /* and ends with */.
+        /*
+        This is a multiline comment.
+        It can span multiple lines.
+        */
+        int age = 25;
+
+C. Documentation comment (Javadoc)
+    Starts with /** and ends with */.
+        /**
+        * This class demonstrates a simple Java program.
+        */
+        public class Demo {
+        }
+Documentation comments can be processed by the Javadoc tool to generate HTML documentation for classes, methods, constructors, and other program elements.

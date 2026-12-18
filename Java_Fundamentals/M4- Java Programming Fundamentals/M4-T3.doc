@@ -1,0 +1,39 @@
+3. Understanding public, static, and void
+
+Consider:
+    public static void display() {
+        System.out.println("Hello");
+    }
+
+- public: an access modifier. It allows the method to be accessed from other classes, subject to Java's access rules.
+
+- static: means the method belongs to the class rather than to an individual object. A static method can be called without creating an object.
+
+- void: the method does not return a value. It can still perform actions, such as printing text.
+
+
+void compared with a return type
+
+This method prints Hello but does not return a value.
+        public static void display() {
+            System.out.println("Hello");
+        }
+        
+
+This method returns an integer value, 100.        
+        public static int calculate() {
+            return 100;
+        }
+
+
+This method returns a double value, 85.5.
+        public static double getPercentage() {
+            return 85.5;
+        }
+
+
+Common return types introduced here:
+- void — no returned value.
+- int — an integer value.
+- double — a floating-point value that can represent decimal numbers.
+The return type describes the kind of value a method returns. void is also a return type; it indicates that no value is returned.

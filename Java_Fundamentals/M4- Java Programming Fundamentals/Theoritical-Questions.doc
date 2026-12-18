@@ -1,0 +1,149 @@
+Question 1: 
+    What is the purpose of the main() method?
+Answer: 
+    The main() method is the starting point of a traditional standalone Java application. It tells the Java launcher where program execution should begin.
+
+Question 2: 
+    Which items in this code are Java keywords?
+        public class Demo {
+            public static void main(String[] args) {
+                int number = 10;
+                System.out.println(number);
+            }
+        }
+Correct answer: 
+    A — public, class, static, void, int.
+Explanation: 
+    These are reserved Java keywords. Demo, main, and number are identifiers. System, out, and println are names from Java's standard library, not Java keywords
+
+Question 3: 
+    Predict the output.
+        public class Demo {
+            public static void main(String[] args) {
+                System.out.print("Java");
+                System.out.println("Programming");
+                System.out.print("Language");
+            }
+        }
+Answer:
+    JavaProgramming
+    Language
+Explanation: 
+    print() does not move to a new line. println() prints its text and then moves to the next line.
+
+Question 4: 
+    Will this code compile successfully? Explain.
+        public class Demo {
+            public static void main(String[] args) {
+                int age = 25;
+                System.out.println(Age);
+            }
+        }
+Answer: 
+    No. Java is case-sensitive. The variable is declared as age, but the code tries to use Age. They are different identifiers, so the compiler cannot find Age.
+Correction:
+    System.out.println(age);
+
+Question 5:
+    What is the difference between void and int in these methods?
+        public static void display() {
+            System.out.println("Hello");
+        }
+
+        public static int calculate() {
+            return 100;
+        }
+Answer: 
+    void means the method does not return a value. It can still perform an action, such as printing Hello. int means the method returns an integer value; here it returns 100.
+
+Question 6: 
+    What does double tell Java about this method?
+        public static double getPercentage() {
+            return 85.5;
+        }
+Answer: 
+    double is the return type. It tells Java that the method returns a double value. The returned value here is 85.5.
+
+Question 7: 
+    Identify the comment types.
+        // This is comment A
+
+        /* This is comment B */
+
+        /**
+        * This is comment C
+        */
+Answer:
+    - A — Single-line comment.
+    - B — Multiline comment.
+    - C — Documentation comment (Javadoc).
+Explanation: 
+    Javadoc can process documentation comments to generate HTML documentation.
+
+Question 8: 
+    Which are valid Java identifiers?
+        A. studentAge
+        B. 2student
+        C. _marks
+        D. class
+        E. $salary
+Correct answers: 
+    A, C, and E.
+
+Explanation:
+    - studentAge is valid because it begins with a letter.
+    - 2student is invalid because an identifier cannot begin with a digit.
+    - _marks is valid because an underscore is allowed at the beginning.
+    - class is invalid because it is a keyword.
+    - $salary is valid because a dollar sign is permitted, although it is not a common naming choice.
+
+Question 9: 
+    Predict the output and explain %.2f.
+        public class Demo {
+            public static void main(String[] args) {
+                double percentage = 86.6778;
+
+                System.out.printf("Percentage: %.2f", percentage);
+            }
+        }
+Answer:
+    Percentage: 86.68
+Explanation: 
+    %.2f displays a floating-point value rounded to two digits after the decimal point. The original variable remains 86.6778.
+
+Question 10: 
+    Predict the output.
+        public class Demo {
+            public static void main(String[] args) {
+                System.out.printf("Java");
+                System.out.printf("Programming%n");
+                System.out.printf("Language");
+            }
+        }
+Answer:
+    JavaProgramming
+    Language
+Explanation: 
+    printf() does not add a newline automatically. %n moves the output to the next line.
+
+Question 11: 
+    Predict the output and explain %s, %d, and %.2f.
+        public class Student {
+            public static void main(String[] args) {
+                String name = "Rahul";
+                int age = 22;
+                double percentage = 89.5678;
+
+                System.out.printf("Name: %s%nAge: %d%nPercentage: %.2f",
+                                name, age, percentage);
+            }
+        }
+Answer:
+    Name: Rahul
+    Age: 22
+    Percentage: 89.57
+Explanation:
+    - %s displays a String value, here Rahul.
+    - %d displays an integer value, here 22.
+    - %.2f displays a floating-point value rounded to two decimal places, here 89.57.
+The original percentage variable still stores 89.5678; only its displayed representation is rounded.

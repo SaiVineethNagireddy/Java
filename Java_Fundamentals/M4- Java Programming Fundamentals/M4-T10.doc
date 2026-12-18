@@ -1,0 +1,18 @@
+10. Whitespace and Indentation
+    Whitespace includes spaces, tabs, and newline characters.
+
+Java generally allows extra whitespace between tokens:
+        int age = 25;
+and
+        int       age       =       25;
+Both are valid Java statements.
+
+Indentation is the spacing used to make nested code easier to read.
+
+        public class Demo {
+            public static void main(String[] args) {
+                int age = 25;
+                System.out.println(age);
+            }
+        }
+A program can compile without indentation, provided its syntax is valid. However, properly indented code is easier to understand, debug, and maintain.

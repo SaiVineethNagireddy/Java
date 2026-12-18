@@ -1,0 +1,20 @@
+1. Structure of a Java Program
+
+A simple Java program:
+        public class HelloWorld {
+            public static void main(String[] args) {
+                System.out.println("Hello, World!");
+            }
+        }
+
+Explanation
+- public class HelloWorld declares a class named HelloWorld.
+- public is an access modifier.
+- class is a Java keyword used to declare a class.
+- main() is the entry point of a traditional Java application. Program execution starts here.
+- System.out.println() prints text and moves the cursor to the next line.
+- Curly braces { } define blocks of code.
+- Most Java statements end with a semicolon ;.
+
+Important idea: sequential execution
+    Statements inside a method generally execute from top to bottom, unless control-flow statements change the order.
